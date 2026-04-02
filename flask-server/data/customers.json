@@ -1,0 +1,427 @@
+[
+  {
+    "customer_id": "446fca1f-52e4-4125-99f7-45299ecd54b4",
+    "first_name": "First0",
+    "last_name": "Last0",
+    "email": "user0@example.com",
+    "phone": "555-0100",
+    "address": {
+      "street": "100 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1980-01-01",
+    "account_balance": 2035.27,
+    "created_at": "2023-01-01T00:00:00Z"
+  },
+  {
+    "customer_id": "e3f584db-cc61-42e7-af99-168823c5a81f",
+    "first_name": "First1",
+    "last_name": "Last1",
+    "email": "user1@example.com",
+    "phone": "555-0101",
+    "address": {
+      "street": "101 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1980-04-10",
+    "account_balance": 2533.67,
+    "created_at": "2023-01-01T01:40:00Z"
+  },
+  {
+    "customer_id": "5c243880-5747-476c-921b-e106a5c27375",
+    "first_name": "First2",
+    "last_name": "Last2",
+    "email": "user2@example.com",
+    "phone": "555-0102",
+    "address": {
+      "street": "102 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1980-07-19",
+    "account_balance": 3979.67,
+    "created_at": "2023-01-01T03:20:00Z"
+  },
+  {
+    "customer_id": "7df24784-cb7e-44f9-9f95-d4953232262a",
+    "first_name": "First3",
+    "last_name": "Last3",
+    "email": "user3@example.com",
+    "phone": "555-0103",
+    "address": {
+      "street": "103 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1980-10-27",
+    "account_balance": 1711.11,
+    "created_at": "2023-01-01T05:00:00Z"
+  },
+  {
+    "customer_id": "2bc12e42-c4f1-4f3c-adf3-eb9beb6c9dc7",
+    "first_name": "First4",
+    "last_name": "Last4",
+    "email": "user4@example.com",
+    "phone": "555-0104",
+    "address": {
+      "street": "104 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1981-02-04",
+    "account_balance": 668.24,
+    "created_at": "2023-01-01T06:40:00Z"
+  },
+  {
+    "customer_id": "c074d44b-111a-45ae-bb05-8e2d97111f54",
+    "first_name": "First5",
+    "last_name": "Last5",
+    "email": "user5@example.com",
+    "phone": "555-0105",
+    "address": {
+      "street": "105 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1981-05-15",
+    "account_balance": 1469.69,
+    "created_at": "2023-01-01T08:20:00Z"
+  },
+  {
+    "customer_id": "26a3b329-8c5b-45e0-8332-43748a579058",
+    "first_name": "First6",
+    "last_name": "Last6",
+    "email": "user6@example.com",
+    "phone": "555-0106",
+    "address": {
+      "street": "106 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1981-08-23",
+    "account_balance": 3430.1,
+    "created_at": "2023-01-01T10:00:00Z"
+  },
+  {
+    "customer_id": "b3428a42-4cb9-4ff8-859c-ab40557f170d",
+    "first_name": "First7",
+    "last_name": "Last7",
+    "email": "user7@example.com",
+    "phone": "555-0107",
+    "address": {
+      "street": "107 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1981-12-01",
+    "account_balance": 2513.86,
+    "created_at": "2023-01-01T11:40:00Z"
+  },
+  {
+    "customer_id": "0fef7b39-b075-422f-b7c6-6daa7af0f8ed",
+    "first_name": "First8",
+    "last_name": "Last8",
+    "email": "user8@example.com",
+    "phone": "555-0108",
+    "address": {
+      "street": "108 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1982-03-11",
+    "account_balance": 2392.15,
+    "created_at": "2023-01-01T13:20:00Z"
+  },
+  {
+    "customer_id": "57969106-020c-4b9c-908e-a22bbb71e912",
+    "first_name": "First9",
+    "last_name": "Last9",
+    "email": "user9@example.com",
+    "phone": "555-0109",
+    "address": {
+      "street": "109 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1982-06-19",
+    "account_balance": 1238.14,
+    "created_at": "2023-01-01T15:00:00Z"
+  },
+  {
+    "customer_id": "8c97e7e2-0be1-4e0f-92b2-7d1b31c02f5a",
+    "first_name": "First10",
+    "last_name": "Last10",
+    "email": "user10@example.com",
+    "phone": "555-0110",
+    "address": {
+      "street": "110 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1982-09-27",
+    "account_balance": 2428.25,
+    "created_at": "2023-01-01T16:40:00Z"
+  },
+  {
+    "customer_id": "84017c24-8844-4b83-ba4f-7139b4703725",
+    "first_name": "First11",
+    "last_name": "Last11",
+    "email": "user11@example.com",
+    "phone": "555-0111",
+    "address": {
+      "street": "111 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1983-01-05",
+    "account_balance": 1168.63,
+    "created_at": "2023-01-01T18:20:00Z"
+  },
+  {
+    "customer_id": "287de149-a618-4073-a503-e1ce055ef7cf",
+    "first_name": "First12",
+    "last_name": "Last12",
+    "email": "user12@example.com",
+    "phone": "555-0112",
+    "address": {
+      "street": "112 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1983-04-15",
+    "account_balance": 3950.91,
+    "created_at": "2023-01-01T20:00:00Z"
+  },
+  {
+    "customer_id": "ff6c5e2a-bd89-4c53-ba01-67aa4298a5a8",
+    "first_name": "First13",
+    "last_name": "Last13",
+    "email": "user13@example.com",
+    "phone": "555-0113",
+    "address": {
+      "street": "113 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1983-07-24",
+    "account_balance": 3087.26,
+    "created_at": "2023-01-01T21:40:00Z"
+  },
+  {
+    "customer_id": "16fef725-ee28-43f0-ae58-ba3a5eb03af4",
+    "first_name": "First14",
+    "last_name": "Last14",
+    "email": "user14@example.com",
+    "phone": "555-0114",
+    "address": {
+      "street": "114 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1983-11-01",
+    "account_balance": 4095.83,
+    "created_at": "2023-01-01T23:20:00Z"
+  },
+  {
+    "customer_id": "29fc5ceb-8864-4788-8fb3-2d47e0832e84",
+    "first_name": "First15",
+    "last_name": "Last15",
+    "email": "user15@example.com",
+    "phone": "555-0115",
+    "address": {
+      "street": "115 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1984-02-09",
+    "account_balance": 2944.73,
+    "created_at": "2023-01-02T01:00:00Z"
+  },
+  {
+    "customer_id": "9df1975b-eea9-4a01-a454-038c2c4bdab8",
+    "first_name": "First16",
+    "last_name": "Last16",
+    "email": "user16@example.com",
+    "phone": "555-0116",
+    "address": {
+      "street": "116 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1984-05-19",
+    "account_balance": 3546.65,
+    "created_at": "2023-01-02T02:40:00Z"
+  },
+  {
+    "customer_id": "73c90a9b-62f9-43b4-bf8d-382349242b5f",
+    "first_name": "First17",
+    "last_name": "Last17",
+    "email": "user17@example.com",
+    "phone": "555-0117",
+    "address": {
+      "street": "117 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1984-08-27",
+    "account_balance": 3666.04,
+    "created_at": "2023-01-02T04:20:00Z"
+  },
+  {
+    "customer_id": "fdf2e75d-8d6b-4f89-bf8b-486170ca6ee9",
+    "first_name": "First18",
+    "last_name": "Last18",
+    "email": "user18@example.com",
+    "phone": "555-0118",
+    "address": {
+      "street": "118 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1984-12-05",
+    "account_balance": 4002.47,
+    "created_at": "2023-01-02T06:00:00Z"
+  },
+  {
+    "customer_id": "87006dcb-b04e-4a55-9532-7c017c1abf2a",
+    "first_name": "First19",
+    "last_name": "Last19",
+    "email": "user19@example.com",
+    "phone": "555-0119",
+    "address": {
+      "street": "119 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1985-03-15",
+    "account_balance": 2675.5,
+    "created_at": "2023-01-02T07:40:00Z"
+  },
+  {
+    "customer_id": "7433b2ca-3da1-4447-8a2f-bfb47452e32c",
+    "first_name": "First20",
+    "last_name": "Last20",
+    "email": "user20@example.com",
+    "phone": "555-0120",
+    "address": {
+      "street": "120 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1985-06-23",
+    "account_balance": 664.83,
+    "created_at": "2023-01-02T09:20:00Z"
+  },
+  {
+    "customer_id": "9e98810f-bf8e-4887-bb98-9ab203f23f11",
+    "first_name": "First21",
+    "last_name": "Last21",
+    "email": "user21@example.com",
+    "phone": "555-0121",
+    "address": {
+      "street": "121 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1985-10-01",
+    "account_balance": 123.44,
+    "created_at": "2023-01-02T11:00:00Z"
+  },
+  {
+    "customer_id": "0434e909-5897-4e2a-94ed-f14051c65d79",
+    "first_name": "First22",
+    "last_name": "Last22",
+    "email": "user22@example.com",
+    "phone": "555-0122",
+    "address": {
+      "street": "122 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1986-01-09",
+    "account_balance": 1478.7,
+    "created_at": "2023-01-02T12:40:00Z"
+  },
+  {
+    "customer_id": "433b5705-a4fa-42b8-aaf7-592855f799e5",
+    "first_name": "First23",
+    "last_name": "Last23",
+    "email": "user23@example.com",
+    "phone": "555-0123",
+    "address": {
+      "street": "123 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1986-04-19",
+    "account_balance": 3929.45,
+    "created_at": "2023-01-02T14:20:00Z"
+  },
+  {
+    "customer_id": "acb2cd7d-240a-4be7-9435-38a3d63a981c",
+    "first_name": "First24",
+    "last_name": "Last24",
+    "email": "user24@example.com",
+    "phone": "555-0124",
+    "address": {
+      "street": "124 Main St",
+      "city": "Metropolis",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "date_of_birth": "1986-07-28",
+    "account_balance": 4208.08,
+    "created_at": "2023-01-02T16:00:00Z"
+  }
+]

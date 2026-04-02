@@ -1,0 +1,36 @@
+networks:
+  default:
+    driver: bridge
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: customer_db
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  flask-server:
+    build: ./flask-server
+    ports:
+      - "5000:5000"
+
+  fastapi-pipeline:
+    build: ./fastapi-pipeline
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://postgres:password@postgres:5432/customer_db
+      FLASK_BASE_URL: http://flask-server:5000
+    depends_on:
+      postgres:
+        condition: service_healthy
+      flask-server:
+        condition: service_started
