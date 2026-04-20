@@ -17,20 +17,23 @@ services:
       timeout: 5s
       retries: 5
 
-  flask-server:
+  mock-server:
     build: ./flask-server
     ports:
       - "5000:5000"
+    depends_on:
+      postgres:
+        condition: service_healthy
 
-  fastapi-pipeline:
+  pipeline-service:
     build: ./fastapi-pipeline
     ports:
       - "8000:8000"
     environment:
       DATABASE_URL: postgresql://postgres:password@postgres:5432/customer_db
-      FLASK_BASE_URL: http://flask-server:5000
+      FLASK_BASE_URL: http://mock-server:5000
     depends_on:
       postgres:
         condition: service_healthy
-      flask-server:
+      mock-server:
         condition: service_started
