@@ -30,6 +30,20 @@ customer-pipeline/
     └── requirements.txt
 ```
 
+## Configuration / environment
+
+The assessment spec defines environment in **`docker-compose.yml`** (not a committed `.env` file):
+
+| Variable | Where set | Purpose |
+|----------|-----------|---------|
+| `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_DB` | `postgres` service | Database bootstrap |
+| `DATABASE_URL` | `pipeline-service` | SQLAlchemy + Postgres connection (matches spec: `postgresql://postgres:password@postgres:5432/customer_db`) |
+| `FLASK_BASE_URL` | `pipeline-service` | Ingestion calls the mock API inside the compose network (`http://mock-server:5000`) |
+
+There is **no checked-in `.env`** (secrets stay out of Git; `.gitignore` lists `.env`).
+
+For **local** FastAPI runs (outside Docker), copy `fastapi-pipeline/.env.example` to `fastapi-pipeline/.env` and adjust hosts (`localhost` instead of `postgres` / `mock-server`). `config.py` loads that file via `python-dotenv` if present.
+
 ## Setup & Run
 
 Ensure you have Docker and Docker Compose installed.
