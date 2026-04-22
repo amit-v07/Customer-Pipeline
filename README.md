@@ -88,7 +88,7 @@ The following E2E flow has been validated:
 
 1. Start stack with:
    ```bash
-   docker compose up -d --build --remove-orphans
+   docker compose up -d --build
    ```
 2. Verify Flask health:
    - `GET /api/health` -> `{"status":"healthy","service":"flask-mock-server"}`
@@ -110,5 +110,3 @@ The following E2E flow has been validated:
 - [x] FastAPI ingests data from Flask into PostgreSQL successfully
 - [x] FastAPI paginated and single-customer API endpoints work
 - [x] Docker setup and README test flow documented
-
-**Confirmed (E2E, 2026-04-21):** `docker compose ps` shows `postgres` (healthy), `mock-server` (up, port 5000), `pipeline-service` (up, port 8000). Flask health OK; Flask `GET /api/customers?page=1&limit=5` returns `total: 25`; `POST /api/ingest` returns `{"status":"success","records_processed":25}`; FastAPI `GET /api/customers?page=1&limit=5` returns `total: 25`; single-customer GET returns 200 for a known id and 404 for a missing id.
